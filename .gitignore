@@ -1,0 +1,46 @@
+# Build outputs
+**/bin/
+**/obj/
+**/out/
+**/publish/
+**/TestResults/
+**/artifacts/
+.temp-build/
+
+# Visual Studio / Rider
+.vs/
+.vscode/
+**/*.suo
+**/*.user
+**/*.userosscache
+**/*.rsuser
+**/*.sln.docstates
+
+# NuGet
+**/packages/
+**/*.nupkg
+**/*.snupkg
+
+# Logs
+**/*.log
+logs/
+
+# Local database files
+**/*.mdf
+**/*.ldf
+
+# Environment and secrets (local only)
+**/.env
+**/.env.*.local
+**/appsettings.Development.json
+**/appsettings.Local.json
+**/appsettings.local.json
+**/appsettings.*.local.json
+**/appsettings.*.secrets.json
+**/secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
